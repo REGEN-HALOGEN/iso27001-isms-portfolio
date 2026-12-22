@@ -1,0 +1,94 @@
+Control,Topic,Decision,Status,Owner,Risks,Reason and measure,Record,Evidence check
+A.5.1,Policy governance,Included,Implemented,Security,R15,Teams handle HR and customer files in different tools. Five approved policies give them shared rules.,E12,Signed issue and acknowledgements
+A.5.2,Accountability,Included,Implemented,CEO,R08,One on-call team serves several functions. A named incident lead and deputy prevent delays.,E05,Duty assignments
+A.5.3,Separation of incompatible duties,Included,Implemented,Engineering,R05,A developer could approve a harmful release. A second engineer must authorize deployment.,E07,Author and reviewer comparison
+A.5.4,Manager oversight,Included,Implemented,People,R04,Managers can grant remote access before training. They must verify readiness first.,E02,Onboarding sign-off
+A.5.5,Authority liaison,Included,Implemented,Security,R08,The reporting window is short. Keep a registered contact and exercise the backup route.,E05,Contact drill
+A.5.6,Security community links,Included,Implemented,Security,R05,A small team lacks specialist coverage. Use a software security forum to check emerging dependency issues.,E08,Forum review note
+A.5.7,Threat analysis,Included,Implemented,Security,R16,Malicious ticket uploads change rapidly. Triage advisories against deployed file handlers.,E08,Weekly triage decision
+A.5.8,Security in projects,Included,Implemented,Engineering,R01,New export features alter tenant boundaries. Require a security review during design.,E07,Design gate
+A.5.9,Asset ownership,Included,Implemented,Operations,R04,Remote devices can go missing. Reconcile the asset ledger against enrolled endpoints.,E02,Device reconciliation
+A.5.10,Permitted use,Included,Implemented,People,R11,Staff see customer files every day. Ban forwarding to personal tools and collect acknowledgements.,E12,P03 acceptance
+A.5.11,Asset return,Included,Implemented,Operations,R03,Departures leave devices and badges outside custody. Track receipt and disable missing items.,E01,Exit checklist
+A.5.12,Sensitivity tiers,Included,Implemented,Security,R15,Personnel data needs stronger restrictions than public help pages. Assign a class at creation.,E10,Workspace classification
+A.5.13,Sensitivity labels,Included,Implemented,Support,R11,A ticket export can lose context. Apply a Restricted label on creation and download.,E09,Export label sample
+A.5.14,Transfer safeguards,Included,Implemented,Support,R11,Agents send links across organizations. Verify recipients and restrict links to authenticated users.,E09,Transfer tests
+A.5.15,Access rules,Included,Implemented,Security,R02,Multiple functions share cloud tools. Limit each group to documented job needs.,E01,Role matrix check
+A.5.16,Identity lifecycle,Included,Implemented,Operations,R03,Local application accounts outlive central sessions. Reconcile the full directory daily.,E01,Application comparison
+A.5.17,Credential handling,Included,Implemented,Security,R02,Weak recovery routes undermine strong sign-in. Require verified recovery and revoke lost keys.,E01,Recovery exercise
+A.5.18,Entitlement reviews,Included,Implemented,Operations,R03,Former agents may retain local access. Check every exit and recertify all roles quarterly.,E01,CA01 retest
+A.5.19,Supplier risk oversight,Included,Implemented,Operations,R07,The relay sees recipient data. Tier it before onboarding and assign an accountable sponsor.,E03,Supplier ratings
+A.5.20,Supplier contract terms,Included,Implemented,Operations,R07,An unannounced transfer could violate promises. Require processing restrictions and change notice in writing.,E03,Contract review
+A.5.21,Technology supply chain,Included,Implemented,Engineering,R05,Nested packages can change release integrity. Track provenance and check dependency changes.,E07,Component manifest
+A.5.22,Supplier performance and changes,Included,Partial,Operations,R07,Mail processing terms can drift. A missed quarterly check was recovered but deputy escalation still needs testing.,E03,CA02 pending retest
+A.5.23,Cloud lifecycle,Included,Implemented,CTO,R07,Hosting concentration complicates exit. Assign configuration duties and test export before renewal.,E03,Exit rehearsal
+A.5.24,Incident preparation,Included,Implemented,Security,R08,"The first responder may be offline. Keep a deputy, playbooks and a tested contact list.",E05,Exercise roster
+A.5.25,Event classification,Included,Implemented,Security,R16,Suspicious uploads may be benign. Classify reach and customer impact before choosing containment.,E05,Triage timeline
+A.5.26,Response execution,Included,Implemented,Platform,R08,"An active incident can outpace escalation. Exercise isolation, reporting and safe restart.",E05,Response timeline
+A.5.27,Lessons from incidents,Included,Implemented,Security,R16,Repeated quarantine alerts waste responder time. Convert drill findings into tracked changes.,E05,After-action note
+A.5.28,Evidence custody,Included,Implemented,Security,R08,Incident decisions may be disputed. Preserve originals and log each evidence transfer.,E05,Custody sample
+A.5.29,Security during disruption,Included,Implemented,CTO,R09,Flooding may force remote administration. Keep authentication and logging mandatory during failover.,E04,Remote shift test
+A.5.30,Recovery readiness,Included,Implemented,Platform,R06,Corrupt migrations threaten the service commitment. Time restores and measure the recovery point.,E04,Recovery exercise
+A.5.31,Obligations tracking,Included,Implemented,Operations,R10,Staged privacy rules and customer terms differ. Recheck applicability and deadlines with counsel.,E10,Obligation review
+A.5.32,Intellectual property,Included,Implemented,Engineering,R05,Unapproved code licences could halt release. Review component permissions before merging.,E07,Licence gate
+A.5.33,Records safeguards,Included,Implemented,Security,R15,Altering an approval undermines the audit trail. Retain protected versions and restrict deletion.,E10,History test
+A.5.34,Personal information,Included,Implemented,Operations,R10,Tickets and staff files have different purposes. Separate request routing and deletion schedules.,E10,Erasure test
+A.5.35,Independent assurance,Included,Implemented,CEO,R15,The Security Lead also operates controls. Assign independent testing directly to the CEO.,E12,Auditor independence record
+A.5.36,Internal compliance checks,Included,Implemented,Security,R03,An approved policy alone cannot prevent delayed exits. Compare actual timestamps to P02.,E01,Exit review
+A.5.37,Written operating instructions,Included,Implemented,Platform,R06,A substitute engineer must recover the service safely. Keep a versioned recovery procedure.,E04,Runbook used in drill
+A.6.1,Pre-employment checks,Included,Implemented,People,R15,Staff can see private records. Verify identity and relevant references with appropriate consent.,E02,Screening sample
+A.6.2,Employment obligations,Included,Implemented,People,R11,Agents handle tenant content. Set confidentiality and reporting duties before access.,E02,Signed terms
+A.6.3,Training and awareness,Included,Implemented,People,R16,Support is exposed to untrusted files. Test recognition and escalation at induction and annually.,E02,Quiz results
+A.6.4,Disciplinary procedure,Included,Implemented,People,R11,"Deliberate data forwarding needs consistent handling. Document investigation, reply and appeal rights.",E02,Process walkthrough
+A.6.5,Role changes and exit,Included,Implemented,People,R03,Old duties can persist after a move. Remove prior groups and reiterate continuing confidentiality.,E01,Mover and exit tests
+A.6.6,Confidentiality commitments,Included,Implemented,People,R15,Staff and reviewers see sensitive contracts. Obtain commitments before access and review annually.,E02,Agreement review
+A.6.7,Remote work,Included,Implemented,Operations,R04,Home networks and shared rooms expose devices. Require private screens and managed sessions.,E02,Remote work attestations
+A.6.8,Event reporting by staff,Included,Implemented,Support,R16,Agents see suspect uploads first. Give them a rapid reporting route and an offline fallback.,E05,Page receipt
+A.7.1,Site boundaries,Included,Implemented,Operations,R14,The office shares a building. A locked suite separates visitors from workstations.,E11,Boundary inspection
+A.7.2,Entry authorization,Included,Implemented,Operations,R14,Lobby clearance does not authorize suite access. Require individual badges and escorted guests.,E11,Visitor sample
+A.7.3,Room protection,Included,Implemented,Operations,R14,An unlocked device cupboard could expose returned laptops. Restrict key custody to Operations.,E11,Key list
+A.7.4,Site monitoring,Included,Implemented,Operations,R14,After-hours entry can go unnoticed. Review door alarms and landlord access reports.,E11,Alarm test
+A.7.5,Environmental hazards,Included,Implemented,Operations,R09,Floodwater and heat can disable office equipment. Elevate stored devices and move duty coverage early.,E11,Seasonal inspection
+A.7.6,Restricted-area work,Included,Implemented,Operations,R14,Repair personnel enter the locked equipment room. Require escort and prohibit photography.,E11,Maintenance visit
+A.7.7,Desk and screen hygiene,Included,Implemented,People,R14,Visitors can see tickets on idle screens. Lock displays in five minutes and clear desks.,E11,Desk sweep
+A.7.8,Equipment positioning,Included,Implemented,Operations,R14,Street-facing desks expose screens. Turn monitors inward and secure unattended docks.,E11,Floor walk
+A.7.9,Off-site assets,Included,Implemented,Operations,R04,Commuting raises theft risk. Assign each laptop to a custodian and prohibit unattended transit storage.,E02,Custody ledger
+A.7.10,Media lifecycle,Included,Implemented,Operations,R04,Removable media can bypass cloud controls. Block USB storage and log custody of failed drives.,E11,Port test and drive log
+A.7.11,Power and utilities,Included,Implemented,Operations,R09,Loss of mains power can interrupt response. Test UPS coverage and review provider resilience.,E11,Power test
+A.7.12,Cable routes,Included,Implemented,Operations,R09,Shared cabling could be disturbed during repairs. Lock network cabinets and inspect protected runs.,E11,Cabinet inspection
+A.7.13,Equipment servicing,Included,Implemented,Operations,R04,External repair can expose local files. Wipe before release or supervise authorized maintenance.,E11,Repair ticket
+A.7.14,Reuse and disposal,Included,Implemented,Operations,R04,A reassigned laptop may retain private data. Verify sanitization before reassignment or destruction.,E11,Wipe certificate
+A.8.1,Managed endpoints,Included,Implemented,Operations,R04,Laptops hold active sessions. Block unmanaged devices and require encryption and endpoint monitoring.,E02,Fleet posture
+A.8.2,Privileged roles,Included,Implemented,Platform,R02 R03,Standing administrative rights magnify account misuse. Issue approved time-limited grants.,E01,Elevation sample
+A.8.3,Data authorization,Included,Implemented,Engineering,R01 R15,Shared databases require tenant and workspace checks on each read and export.,E07,Isolation tests
+A.8.4,Repository access,Included,Implemented,Engineering,R05,Source writes affect every release. Restrict write roles and protect the default branch.,E07,Repository settings
+A.8.5,Authentication quality,Included,Implemented,Security,R02,Staff administer internet-facing services. Require hardware-backed sign-in for administrators.,E01,Key challenge
+A.8.6,Throughput and capacity,Included,Implemented,Platform,R12,One busy tenant can starve others. Track queue saturation and enforce per-tenant quotas.,E08,Load rehearsal
+A.8.7,Malware defences,Included,Implemented,Security,R16,Uploads arrive from unknown senders. Isolate files until scanning completes.,E09,Quarantine test
+A.8.8,Vulnerability handling,Included,Implemented,Engineering,R05,Third-party libraries age quickly. Assign patch deadlines by exposure and verify resolution.,E08,Remediation sample
+A.8.9,Configuration baselines,Included,Implemented,Platform,R13,Debug changes can expose credentials. Compare deployed settings with reviewed templates daily.,E08,Drift report
+A.8.10,Data removal,Included,Implemented,Platform,R10,Contract termination must cover restored copies. Replay deletion markers before enabling access.,E10,Purge exercise
+A.8.11,Masking sensitive fields,Included,Implemented,Support,R11,Agents rarely need full contact details. Mask addresses until a justified reveal.,E09,Masked view
+A.8.12,Leakage prevention,Included,Implemented,Security,R11,Staff may forward customer files. Block unauthorized uploads and external sharing of restricted material.,E09,Outbound checks
+A.8.13,Recovery copies,Included,Implemented,Platform,R06,A bad migration can affect every live replica. Keep immutable copies with a separate administrator.,E04,Vault restore
+A.8.14,Service redundancy,Included,Implemented,Platform,R09,A zone failure could stop intake. Maintain two active zones and a second-region recovery path.,E04,Failover record
+A.8.15,Event recording,Included,Implemented,Platform,R08,"Investigations need reliable attribution. Centralize identity, endpoint, supplier and runtime events in India.",E06,Source inventory
+A.8.16,Operational monitoring,Included,Implemented,Platform,R12,A backlog can grow silently. Alert the on-call engineer on sustained saturation.,E08,Alarm routing
+A.8.17,Common time sources,Included,Implemented,Platform,R08,Divergent clocks obscure the start of a reporting window. Use traceable synchronization and drift alarms.,E06,Clock comparison
+A.8.18,Administrative utilities,Included,Implemented,Platform,R13,Diagnostic tools can reveal secrets. Permit only approved tools through recorded elevated sessions.,E08,Utility allowlist
+A.8.19,Production software installs,Included,Implemented,Platform,R05,Ad hoc installations bypass release review. Limit deployment to signed pipeline outputs.,E07,Install gate
+A.8.20,Network protection,Included,Implemented,Platform,R01,Public endpoints share hosting with private data. Deny direct inbound access to stores.,E08,Network rule review
+A.8.21,Network provider safeguards,Included,Implemented,Operations,R09,Remote duty relies on managed connectivity. Specify service levels and authenticated network access.,E03,Connectivity terms
+A.8.22,Network separation,Included,Implemented,Platform,R01,"Developer systems should never reach tenant databases. Separate build, staging and production routes.",E08,Route check
+A.8.23,Web destination filtering,Included,Implemented,Security,R16,Ticket links can point to harmful sites. Apply reputation filtering to managed browsers.,E09,Safe filter test
+A.8.24,Encryption and key custody,Included,Implemented,Platform,R13,Backups and sessions contain restricted data. Enforce encryption and separate key administration from use.,E08,Key role review
+A.8.25,Development lifecycle,Included,Implemented,Engineering,R05,Frequent releases require repeatable security gates from design through deployment.,E07,Release checklist
+A.8.26,Application safeguards,Included,Implemented,Engineering,R01,An export endpoint could omit tenant context. Define denial and logging criteria before coding.,E07,Acceptance criteria
+A.8.27,Secure design principles,Included,Implemented,CTO,R01,Shared services widen the effects of a fault. Review trust boundaries and default-deny service roles.,E07,Architecture review
+A.8.28,Coding practices,Included,Implemented,Engineering,R01,Inconsistent data queries can skip authorization. Require the tenant-scoped data layer and peer review.,E07,Review sample
+A.8.29,Pre-release security tests,Included,Implemented,Engineering,R01,A correct design can regress. Block releases when negative access tests fail.,E07,Pipeline results
+A.8.30,External software development,Excluded,N/A,CTO,-,"Only employees design, code and test the product. No custom development is commissioned. Reassess before engaging a contractor. Purchased components remain under A.5.21.",-,Scope review at procurement
+A.8.31,Environment separation,Included,Implemented,Platform,R05,"Test builds may be unstable. Use separate accounts, roles and datasets for each stage.",E07,Account boundary check
+A.8.32,Change authorization,Included,Implemented,Engineering,R05,"A rushed migration may break all tenants. Require review, rollback and post-change checks.",E07,Change ticket
+A.8.33,Test dataset handling,Included,Implemented,Engineering,R11,Copied production tickets expose private messages. Generate synthetic test fixtures and check imports.,E07,Fixture review
+A.8.34,Safe assurance testing,Included,Implemented,Security,R15,"Audit queries could expose records or disrupt service. Use read-only extracts, scope limits and a stop contact.",E12,Audit engagement
