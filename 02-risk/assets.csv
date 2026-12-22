@@ -1,0 +1,17 @@
+Asset,Asset group,Owner,Location,Class,CIA,Retention or exit,Safeguard
+AS01,Ticket records,Support,Mumbai SQL,Restricted,HHH,Active term plus 30 days,Tenant checks and encrypted storage
+AS02,Customer attachments,Platform,Mumbai object service,Restricted,HHM,Follow ticket lifecycle,Private objects and short-lived links
+AS03,API and web runtime,Engineering,Mumbai compute,Internal,MHH,Retire old image after rollback window of 14 days,Two zones and release gates
+AS04,Workforce accounts,Operations,Identity service,Confidential,HHH,Disable on departure and retain audit trail 365 days,SSO and hardware keys
+AS05,Company laptops (30),Operations,Pune and remote,Restricted,HHM,Verified wipe on return or reuse,Managed encryption and endpoint protection
+AS06,Source code,Engineering,Hosted Git service,Confidential,HHM,Product life plus 12 months,Protected branches
+AS07,Build service and packages,Engineering,Isolated runners,Confidential,MHH,Ephemeral runners and 90-day artefacts,Reviewed dependencies
+AS08,Service secrets and keys,Platform,Managed vault,Restricted,HHH,Revoke on misuse and retire after dependent data expires,Separate key roles
+AS09,Recovery copies,Platform,Hyderabad vault,Restricted,HHH,35-day rolling expiry,Immutable copies and separate admin
+AS10,Security and audit logs,Security,India archive,Confidential,MHH,365 days plus documented holds,Write-protected ingestion
+AS11,Mail relay and recipient list,Support,Mail supplier,Confidential,HMM,Purge delivery queue within 24 hours,Opaque links and minimal payloads
+AS12,Personnel records,People,HR workspace,Restricted,HHM,Tenure plus 24 months subject to legal schedule,People group only
+AS13,Pune office and badges,Operations,Leased suite,Internal,MHM,Revoke badges on exit and keep visitor logs 90 days,Escorts and door access
+AS14,Customer contracts and invoices,Operations,Finance workspace,Confidential,HHM,Seven years under mock schedule subject to legal review,Restricted finance roles
+AS15,On-call team and runbooks,CTO,Distributed India,Confidential,MHH,Replace roster monthly and archive revisions 24 months,Secondary duty region and offline copy
+AS16,ISMS and supplier evidence,Security,Assurance workspace,Confidential,MHH,Three years from supersession or closure,Versioning and restricted access

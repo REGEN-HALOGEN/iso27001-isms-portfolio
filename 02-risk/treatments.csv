@@ -1,0 +1,17 @@
+Plan,Risk,Option,Owner,Action,Key controls,Pass condition,Baseline record,Due or recheck,Decision,Target
+T01,R01,Reduce,Engineering,Keep export tests as a release gate,A.5.8 A.8.3 A.8.26 A.8.29,Every tenant mismatch denied in next release,E07,2027-03-18,Operating - accepted,5
+T02,R02,Reduce,Security,Repeat privileged sign-in challenge,A.5.17 A.8.2 A.8.5,All eight administrators challenged and no permanent grants,E01,2027-03-18,Operating - accepted,5
+T03,R03,Reduce,Operations,Retain daily reconciliation and repeat on next real exit,A.5.18 A.6.5 A.8.2,All sessions and local accounts disabled within four hours,E01,2027-03-18,Operating - accepted,8
+T04,R04,Reduce,People,Check wipe readiness and cache restrictions,A.6.7 A.7.9 A.8.1,All 30 devices encrypted and HR download blocked,E02,2027-03-18,Operating - accepted,4
+T05,R05,Reduce,Engineering,Repeat quarantine test on the next build,A.5.21 A.8.4 A.8.25 A.8.32,Unapproved version blocked before deployment,E07,2027-03-18,Operating - accepted,5
+T06,R06,Reduce,Platform,Include a region-loss drill and deletion replay,A.8.13 A.5.30,Restore within 240 minutes with at most 60 minutes lost,E04,2027-03-18,Operating - accepted,6
+T07,R07,Reduce,Operations,Enforce named deputy and test escalation twice under CA02,A.5.19 A.5.20 A.5.22 A.5.23,Two reminders acknowledged and independent retest passed,E03,2026-12-30,Open - temporary CEO authority,8
+T08,R08,Reduce,Security,Rehearse contact escalation and reconcile every source,A.5.24 A.5.26 A.8.15 A.8.17,All sources present and simulated filing under six hours,E06,2027-03-18,Operating - accepted,8
+T09,R09,Reduce,CTO,Exercise remote-only shift before monsoon,A.5.29 A.7.5 A.7.11 A.8.14,Secondary lead takes duty within 30 minutes,E04,2027-03-18,Operating - accepted,6
+T10,R10,Reduce,Support,Reconcile purge and restore samples,A.5.31 A.5.34 A.8.10,No expired records visible after replay,E10,2027-03-18,Operating - accepted,4
+T11,R11,Reduce,Support,Retest outbound rules using synthetic data,A.5.14 A.8.11 A.8.12,All five restricted transfers blocked,E09,2027-03-18,Operating - accepted,8
+T12,R12,Retain,Platform,Track saturation and review quotas monthly,A.8.6 A.8.16,No sustained queue saturation over 80 percent for 15 minutes,E08,2027-03-18,Operating - accepted,4
+T13,R13,Reduce,Platform,Repeat secret detection test and revoke drill,A.8.9 A.8.18 A.8.24,No sensitive test tokens in logs and revocation verified,E08,2027-03-18,Operating - accepted,5
+T14,R14,Retain,Operations,Review visitor log and lock settings,A.7.2 A.7.4 A.7.7,Every sampled visit has escort and exit time,E11,2027-03-18,Operating - accepted,3
+T15,R15,Reduce,People,Compare group membership with approved job roles,A.5.12 A.5.33 A.8.3,Zero unexplained readers or overwritten approvals,E10,2027-03-18,Operating - accepted,4
+T16,R16,Reduce,Security,Exercise quarantine and escalation with a harmless fixture,A.6.8 A.8.7 A.8.23,Fixture blocked and duty lead paged within 15 minutes,E09,2027-03-18,Operating - accepted,6

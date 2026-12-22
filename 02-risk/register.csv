@@ -1,0 +1,17 @@
+Risk,Assets,Loss,Scenario,Owner,Inherent L,Inherent I,Inherent,Current L,Current I,Current,Band,Target L,Target I,Target,Current basis,Record
+R01,AS01 AS02 AS03,CI,Missing tenant checks in a new export expose another customer's tickets.,Engineering,4,5,20,1,5,5,Moderate,1,5,5,Server-side tenant context and negative tests on each release,E07
+R02,AS04 AS08,CIA,A deceptive login captures a privileged session and allows production changes.,Security,4,5,20,1,5,5,Moderate,1,5,5,Hardware keys and expiring privileged roles limit reuse,E01
+R03,AS04 AS06 AS13,CI,"An exit ticket closes before a local account is disabled, allowing access after departure.",Operations,4,4,16,2,4,8,Moderate,2,4,8,Reconciliation and a closure gate passed three supervised tests,E01
+R04,AS05 AS12,C,A lost home-working laptop exposes cached personnel documents.,People,4,4,16,1,4,4,Low,1,4,4,Managed encryption and restrictions on offline HR files,E02
+R05,AS06 AS07 AS03,CI,A compromised dependency enters the build and changes a release for all customers.,Engineering,4,5,20,1,5,5,Moderate,1,5,5,Locked dependencies and independent review stop unapproved versions,E07
+R06,AS01 AS02 AS09,IA,A bad migration corrupts tickets and unrestorable copies prolong downtime.,Platform,3,5,15,2,3,6,Moderate,2,3,6,Isolated restore met both recovery objectives with matched records,E04
+R07,AS11 AS16,C,An overdue mail supplier review conceals an unapproved processing change affecting addresses.,Operations,4,4,16,3,4,12,High,2,4,8,Minimal payloads and contractual notices limit exposure but monitoring failed,E03
+R08,AS10 AS15,IA,Missing logs or unreliable clocks delay reportable incident triage beyond the deadline.,Security,4,4,16,2,4,8,Moderate,2,4,8,Clock alarms and daily source reconciliation catch gaps,E06
+R09,AS13 AS15 AS03,A,Flooding interrupts local power and prevents Pune responders from reaching the office.,CTO,3,4,12,2,3,6,Moderate,2,3,6,Distributed rota and remote recovery drill limit disruption,E04
+R10,AS01 AS09 AS14,C,Expired ticket content returns after a restore and violates deletion terms.,Support,3,4,12,1,4,4,Low,1,4,4,Deletion markers replayed before reopening restored data,E10
+R11,AS01 AS02 AS11,C,An agent pastes a private attachment into an external message to the wrong tenant.,Support,4,4,16,2,4,8,Moderate,2,4,8,Recipient check and outbound restrictions block raw attachments,E09
+R12,AS03 AS07,A,A customer traffic spike exhausts workers and stalls the shared queue.,Platform,4,3,12,2,2,4,Low,2,2,4,Tenant quotas and queue alarms contain overload,E08
+R13,AS08 AS03,CI,A service credential appears in diagnostic output and permits unauthorized reads.,Platform,4,5,20,1,5,5,Moderate,1,5,5,Masked diagnostics and short-lived workload credentials,E08
+R14,AS13 AS05,CI,An unescorted visitor accesses an unattended company laptop.,Operations,3,3,9,1,3,3,Low,1,3,3,Badge controls and five-minute screen lock reduce opportunity,E11
+R15,AS12 AS14 AS16,CI,A broad workspace group exposes employee or contract files and invalidates audit evidence.,People,3,4,12,1,4,4,Low,1,4,4,Restricted groups and version histories reviewed quarterly,E10
+R16,AS02 AS05 AS15,CIA,A malicious attachment affects a support device and interrupts triage.,Security,4,4,16,2,3,6,Moderate,2,3,6,Attachment isolation and endpoint containment limit spread,E09
