@@ -1,0 +1,6 @@
+ID,Provider,Service,Tier,Sponsor,Exposure,Review due,Reviewed,On time,Decision,Next due,Exit safeguard
+V01,StrataRain,Cloud hosting,1,CTO,Tickets and encrypted copies,2026-11-12,2026-11-10,Yes,Renew after region check,2027-02-12,Export and reconcile vault
+V02,GatePine,Identity,1,Operations,Workforce access,2026-11-18,2026-11-17,Yes,Retain with recovery test,2027-02-18,Export groups and revoke federation
+V03,PostKite,Mail relay,1,Support,Addresses and opaque links,2026-11-20,2026-12-03,No,Restrict changes under CA02,2027-02-20,Purge queue and revoke key
+V04,ForgeBay,Source and build hosting,1,Engineering,Code and build artefacts,2026-11-25,2026-11-24,Yes,Retain with role limits,2027-02-25,Mirror code and revoke integrations
+V05,StoneArc,Building and connectivity,2,Operations,Visitor and service records,2026-10-20,2026-10-19,Yes,Retain escorted entry,2027-10-20,Collect badges and remove routes
