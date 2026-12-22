@@ -1,0 +1,21 @@
+Test,Criterion,Question,Procedure and sample,Evidence,Result,Observation
+Q01,4.1–4.2,"Are business changes, climate relevance and party needs evaluated?",Inspect G01 and trace flood risk to R09 and service terms,G01 E04,Pass,Remote coverage tested
+Q02,4.3–4.4,Does the boundary include dependencies and handoffs?,Walk ticket storage and mail transfer into the inventory,G01 AS01 AS11,Pass,Hosting and relay responsibilities identified
+Q03,5.1–5.3,"Does leadership own policy, roles and funding?",Check baseline approval and ask two leads to describe escalation,P01 E12 OP01,Pass,CEO and deputy roles assigned
+Q04,6.1.1–6.1.2,Are risks and opportunities evaluated consistently?,Rescore R01 R06 R07 and inspect OPP01,R00 E03 E04 E07,Pass,Scales and action thresholds repeatable
+Q05,6.1.3,Do decisions cover all controls including exceptions?,Count baseline entries and challenge external development boundary,S01 G01,Pass,93 decisions and employee-only delivery
+Q06,6.2–6.3,Do objectives have resources and planned changes have owners?,Compare O1 to O5 with November data and inspect CH33,OP01 E07,Pass,Misses visible and release approved
+Q07,7.1–7.3,Are people competent before receiving access?,Compare three hires and active roster to learning records,E02,Pass,30 of 30 trained
+Q08,7.4–7.5,Are notices and approved records controlled?,Trace one simulated notice and inspect five policy approvals,E05 E12,Pass,Submission route and owners recorded
+Q09,8.1 / A.5.18,Were local rights removed within four hours?,Compare all four November exits to P02,E01,NC01,J43 exceeded limit by 140 minutes
+Q10,8.1 / A.5.22,Did each Tier 1 review meet its deadline?,Inspect all four November due dates and escalation trail,E03,NC02,V03 overdue with no timely escalation
+Q11,8.1 / A.6.8,Can personnel raise an event promptly?,Compare first notice and duty page in IR11,E05,Pass,Six minutes to report
+Q12,8.1 / A.7.2,Is entry authorized and recorded?,Sample five visitors against entry and escort log,E11,Pass,Five complete entries
+Q13,8.1 / A.8.29,Does tenant isolation gate releases?,Review three changes and all CH33 denial cases,E07,Pass,12 denials as expected
+Q14,8.1 / A.8.15–17,Can investigators rely on logs and clocks?,Compare eight families and sample one archived event,E06 E08,Pass,All present and alarm live
+Q15,8.2–8.3,Are risk changes assessed and treatments tested?,Trace restore and transfer risks to test results,E04 E09,Pass,Recovery and block tests recorded
+Q16,9.1,Can KPI results be reproduced?,Recalculate November exits and uptime,E01 E08,Pass,75 percent and 99.95 percent
+Q17,9.2,Is the programme independent and risk-based?,Check appointment and scope against higher exposures,E12 IA01,Pass,Direct reporting to CEO
+Q18,9.3,Does leadership follow up review actions?,Check September minutes and spare-key action,E12,Pass,8 of 8 reconciled
+Q19,10.1,Can the next drill be improved?,Check DR11 owner and future region exercise plan,E04,OFI01,Name alternate-region exercise lead
+Q20,10.2,Does the process require cause analysis and verification?,Walk the escalation and corrective action workflow with Security,IA01 E05,Pass,Design reviewed with no earlier audit closures to sample
